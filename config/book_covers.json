@@ -1,0 +1,229 @@
+{
+  "covers": {
+    "first-love": {
+      "title": "初恋",
+      "author": "屠格涅夫",
+      "publisher": "",
+      "file": "assets/book_covers/first-love.jpg",
+      "width": 1800,
+      "height": 2700,
+      "source": "curated_library"
+    },
+    "one-hundred-years-of-solitude": {
+      "title": "百年孤独",
+      "author": "加西亚·马尔克斯",
+      "publisher": "",
+      "file": "assets/book_covers/one-hundred-years-of-solitude.jpg",
+      "width": 1800,
+      "height": 2700,
+      "source": "curated_library"
+    },
+    "garden-of-forking-paths": {
+      "title": "小径分岔的花园",
+      "author": "博尔赫斯",
+      "publisher": "",
+      "file": "assets/book_covers/garden-of-forking-paths.jpg",
+      "width": 1800,
+      "height": 2700,
+      "source": "curated_library"
+    },
+    "les-miserables": {
+      "title": "悲惨世界",
+      "author": "维克多·雨果",
+      "publisher": "",
+      "file": "assets/book_covers/les-miserables.jpg",
+      "width": 1800,
+      "height": 2700,
+      "source": "curated_library"
+    },
+    "the-republic": {
+      "title": "理想国",
+      "author": "柏拉图",
+      "publisher": "",
+      "file": "assets/book_covers/the-republic.jpg",
+      "width": 1800,
+      "height": 2700,
+      "source": "curated_library"
+    },
+    "a-pale-view-of-hills": {
+      "title": "远山淡影",
+      "author": "石黑一雄",
+      "publisher": "",
+      "file": "assets/book_covers/a-pale-view-of-hills.jpg",
+      "width": 1800,
+      "height": 2700,
+      "source": "curated_library"
+    },
+    "the-yellow-wallpaper": {
+      "title": "黄色墙纸",
+      "author": "吉尔曼",
+      "publisher": "",
+      "file": "assets/book_covers/the-yellow-wallpaper.jpg",
+      "width": 1800,
+      "height": 2700,
+      "source": "curated_library"
+    },
+    "the-stranger": {
+      "title": "局外人",
+      "author": "加缪",
+      "publisher": "",
+      "file": "assets/book_covers/the-stranger.jpg",
+      "width": 896,
+      "height": 1200,
+      "source": "curated_library"
+    },
+    "the-moon-and-sixpence": {
+      "title": "月亮与六便士",
+      "author": "毛姆",
+      "publisher": "",
+      "file": "assets/book_covers/the-moon-and-sixpence.jpg",
+      "width": 896,
+      "height": 1200,
+      "source": "curated_library"
+    },
+    "to-live": {
+      "title": "活着",
+      "author": "余华",
+      "publisher": "作家出版社",
+      "file": "assets/book_covers/to-live.jpg",
+      "width": 428,
+      "height": 428,
+      "source": "publisher_cover"
+    },
+    "no-longer-human": {
+      "title": "人间失格",
+      "author": "[日]太宰治",
+      "publisher": "上海译文出版社有限公司",
+      "file": "assets/book_covers/no-longer-human.jpg",
+      "width": 428,
+      "height": 599,
+      "source": "publisher_cover"
+    },
+    "courage-to-be-disliked": {
+      "title": "被讨厌的勇气",
+      "author": "[日]岸见一郎",
+      "publisher": "浙江科学技术出版社",
+      "file": "assets/book_covers/courage-to-be-disliked.jpg",
+      "width": 428,
+      "height": 575,
+      "source": "publisher_cover"
+    },
+    "walden": {
+      "title": "瓦尔登湖",
+      "author": "[美]梭罗",
+      "publisher": "北京出版集团北京十月文艺出版社",
+      "file": "assets/book_covers/walden.jpg",
+      "width": 428,
+      "height": 625,
+      "source": "publisher_cover"
+    },
+    "siddhartha": {
+      "title": "悉达多",
+      "author": "[德]赫尔曼·黑塞",
+      "publisher": "人民文学出版社",
+      "file": "assets/book_covers/siddhartha.jpg",
+      "width": 428,
+      "height": 613,
+      "source": "publisher_cover"
+    },
+    "jane-eyre": {
+      "title": "简·爱",
+      "author": "夏洛蒂·勃朗特",
+      "publisher": "人民文学出版社",
+      "file": "assets/book_covers/jane-eyre.jpg",
+      "width": 428,
+      "height": 616,
+      "source": "publisher_cover"
+    },
+    "the-painted-veil": {
+      "title": "面纱",
+      "author": "[英]威廉·萨默塞特·毛姆",
+      "publisher": "江苏凤凰文艺出版社",
+      "file": "assets/book_covers/the-painted-veil.jpg",
+      "width": 428,
+      "height": 616,
+      "source": "publisher_cover"
+    },
+    "normal-people": {
+      "title": "正常人",
+      "author": "[美]詹妮特·麦柯迪",
+      "publisher": "中国友谊出版有限责任公司",
+      "file": "assets/book_covers/normal-people.jpg",
+      "width": 428,
+      "height": 571,
+      "source": "publisher_cover"
+    },
+    "half-a-lifelong-romance": {
+      "title": "半生缘",
+      "author": "艾文茵",
+      "publisher": "石油工业出版社",
+      "file": "assets/book_covers/half-a-lifelong-romance.jpg",
+      "width": 428,
+      "height": 616,
+      "source": "publisher_cover"
+    },
+    "me-and-the-temple-of-earth": {
+      "title": "我与地坛",
+      "author": "史铁生",
+      "publisher": "天地出版社",
+      "file": "assets/book_covers/me-and-the-temple-of-earth.jpg",
+      "width": 428,
+      "height": 616,
+      "source": "publisher_cover"
+    },
+    "convenience-store-woman": {
+      "title": "人间便利店",
+      "author": "村田沙耶香",
+      "publisher": "湖南文艺出版社",
+      "file": "assets/book_covers/convenience-store-woman.jpg",
+      "width": 428,
+      "height": 616,
+      "source": "publisher_cover"
+    },
+    "animal-farm": {
+      "title": "动物农场",
+      "author": "乔治·奥威尔",
+      "publisher": "江苏凤凰文艺出版社",
+      "file": "assets/book_covers/animal-farm.jpg",
+      "width": 428,
+      "height": 616,
+      "source": "publisher_cover"
+    },
+    "the-metamorphosis": {
+      "title": "变形记",
+      "author": "[奥]弗兰茨·卡夫卡",
+      "publisher": "人民文学出版社",
+      "file": "assets/book_covers/the-metamorphosis.jpg",
+      "width": 428,
+      "height": 607,
+      "source": "publisher_cover"
+    },
+    "steppenwolf": {
+      "title": "荒原狼",
+      "author": "[德]赫尔曼·黑塞",
+      "publisher": "陕西师范大学出版总社",
+      "file": "assets/book_covers/steppenwolf.jpg",
+      "width": 428,
+      "height": 616,
+      "source": "publisher_cover"
+    },
+    "escape-from-freedom": {
+      "title": "逃避自由",
+      "author": "[美]艾里希·弗洛姆",
+      "publisher": "人民文学出版社",
+      "file": "assets/book_covers/escape-from-freedom.jpg",
+      "width": 428,
+      "height": 600,
+      "source": "publisher_cover"
+    },
+    "the-little-prince": {
+      "title": "小王子",
+      "author": "[法]圣埃克苏佩里著 钟书峰编",
+      "publisher": "",
+      "file": "assets/book_covers/the-little-prince.jpg",
+      "width": 428,
+      "height": 651,
+      "source": "publisher_cover"
+    }
+  }
+}

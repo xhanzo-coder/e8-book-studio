@@ -1,0 +1,31 @@
+{
+  "mix_standard": {
+    "bgm_under_voice_db": -12.5,
+    "bgm_end_card_db": -7.5,
+    "sfx_rel_voice_db": -4.5,
+    "master_lufs": -12.5,
+    "master_true_peak_dbtp": -1.2,
+    "note": "动态响度差校准：无论底乐原始响度高低，程序自动测量有效人声 RMS，保证旁白段音乐明显低于人声 (-12.5 dB) 且明显低于翻书/锁封音效 (+8.0 dB above BGM)，末卡无人声时音乐温和回升至 -7.5 dB 并自然淡出。"
+  },
+  "tracks": {
+    "calm_fate": {
+      "file": "assets/bgm/01-calm_fate.wav",
+      "mood": "清醒、宿命、克制、氛围感文学独白",
+      "bgm_under_voice_db": -12.5,
+      "bgm_end_card_db": -7.5
+    },
+    "urban_rain": {
+      "file": "assets/bgm/02-urban_rain.wav",
+      "mood": "都市孤独、安静沉思、疏离克制",
+      "bgm_under_voice_db": -12.5,
+      "bgm_end_card_db": -7.5
+    },
+    "lyrical_horizon": {
+      "file": "assets/bgm/03-lyrical_horizon.wav",
+      "mood": "缓慢抒情、出走释怀、辽阔治愈",
+      "bgm_under_voice_db": -12.5,
+      "bgm_end_card_db": -7.5
+    }
+  },
+  "default_track": "calm_fate"
+}

@@ -1,0 +1,14 @@
+{
+  "default_hook": "dark_profile",
+  "hooks": {
+    "dark_profile": {
+      "file": "assets/hooks/01-dark_profile.jpg",
+      "style": "暗调虚化人群前的克制侧脸（适合清醒、合群边界、人性洞察类）"
+    },
+    "rain_window": {
+      "file": "assets/hooks/02-rain_window.jpg",
+      "style": "深夜雨窗列车静思侧脸（适合都市内耗、出走、孤独治愈、亲密关系类）"
+    }
+  },
+  "note": "默认每期随书定制 1 张 16:9 片头图（素材/shot0_hook_wide.jpg）以避免每期固定同一张人脸；仅当用户明确要求省图复用或自行替换为无脸自然动态短片(.mp4)时，才使用 hook:<name>。"
+}

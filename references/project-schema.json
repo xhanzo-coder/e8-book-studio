@@ -1,0 +1,41 @@
+{
+  "book_title": "局外人",
+  "book_title_en": "L'ÉTRANGER",
+  "author_line": "[法] 阿尔贝·加缪 / 著",
+  "cover_author_line": "[法] 阿尔贝·加缪 · 著",
+  "keyword": "清醒",
+  "music_track": "calm_fate",
+  "voice_mp3": "旁白-MiniMax.mp3",
+  "srt_path": "制作/双语字幕.srt",
+  "output_mp4": "局外人-合群的代价.mp4",
+  "cover_backdrop": "素材/shot5_scene4.jpg",
+  "assets": {
+    "shot0_hook_wide": "素材/shot0_hook_wide.jpg",
+    "cover_target": "auto",
+    "shot2_scene1": "素材/shot2_scene1.jpg",
+    "shot3_scene2": "素材/shot3_scene2.jpg",
+    "shot4_scene3": "素材/shot4_scene3.jpg",
+    "shot5_scene4": "素材/shot5_scene4.jpg"
+  },
+  "timeline": {
+    "keyword_time": 1.80,
+    "carousel_start": 3.95,
+    "carousel_lock": 5.55,
+    "body_start": 6.95,
+    "scene_cuts": [13.60, 19.90, 29.60],
+    "end_card_start": 40.15,
+    "total_duration": 43.20
+  },
+  "end_quote": {
+    "zh_lines": [
+      "“在我们这个社会里，",
+      "任何一个在母亲的葬礼上不哭的人，",
+      "都有被判处死刑的危险。”"
+    ],
+    "en_lines": [
+      "\"In our society any man who does not weep at his mother's funeral",
+      "runs the risk of being sentenced to death.\""
+    ],
+    "attribution": "—— 阿尔贝·加缪《局外人》（柳鸣九 译）"
+  }
+}

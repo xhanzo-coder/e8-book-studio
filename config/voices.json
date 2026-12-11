@@ -1,0 +1,33 @@
+{
+  "default_model": "speech-2.8-hd",
+  "default_voice": "warm_male",
+  "voices": {
+    "warm_male": {
+      "display_name": "温润男声",
+      "voice_id": "Chinese (Mandarin)_Gentleman",
+      "model": "speech-2.8-hd",
+      "speed": 1.0,
+      "vol": 1.0,
+      "pitch": 0,
+      "style": "温润清亮、真诚自然、娓娓道来（项目主推文学书评男声）"
+    },
+    "healing_female": {
+      "display_name": "治愈博主（低沉女声）",
+      "voice_id": "Chinese_wenrounvxing",
+      "model": "speech-2.8-hd",
+      "speed": 1.0,
+      "vol": 1.0,
+      "pitch": 0,
+      "style": "柔和低沉的晚间播音女声，低回委婉、温存从容"
+    },
+    "steady_male": {
+      "display_name": "沉稳男声",
+      "voice_id": "Chinese (Mandarin)_Reliable_Executive",
+      "model": "speech-2.8-hd",
+      "speed": 1.0,
+      "vol": 1.0,
+      "pitch": 0,
+      "style": "沉稳干练、低沉厚实带磁性"
+    }
+  }
+}
